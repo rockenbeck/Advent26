@@ -28,7 +28,7 @@ class Mp:
 
 	def __setitem__(self, xy, ch):
 		if xy[0] < 0 or xy[0] >= self.xMax or xy[1] < 0 or xy[1] >= self.yMax:
-			assert(false)
+			assert False
 		self.undoStack.append((xy, self.mpXyCh[xy], ch))
 		self.mpXyCh[xy] = ch
 
@@ -103,7 +103,7 @@ class Connector():
 	def disconnectAll(self):
 		### Disconnect all elements, but leave them in connector
 		###  The hope is that this might be much faster
-		
+
 		for t in self.mpTTOther.keys():
 			self.mpTTOther[t] = t
 
